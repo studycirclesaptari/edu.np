@@ -1,0 +1,1520 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#082b59">
+<meta name="description" content="Official website of Shree Baba Dihibhar Study Circle, Nargho-3, Rajgarh Rural Municipality, Saptari, Nepal.">
+<title>Shree Baba Dihibhar Study Circle | Official Portal</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+
+<style>
+:root{
+ --navy:#082b59;
+ --navy2:#061d3d;
+ --blue:#1559a2;
+ --blue2:#2877c7;
+ --gold:#e9bd5b;
+ --gold2:#f8df9e;
+ --ink:#192c43;
+ --muted:#68798e;
+ --light:#f3f6fa;
+ --white:#fff;
+ --line:#e2e9f1;
+ --green:#17845b;
+ --red:#c13b42;
+ --shadow:0 15px 45px rgba(8,43,89,.10);
+ --radius:15px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--light);color:var(--ink);font-family:"DM Sans",Arial,sans-serif}
+a{text-decoration:none;color:inherit}
+button,input,select,textarea{font:inherit}
+button{cursor:pointer}
+img{max-width:100%}
+.hidden{display:none!important}
+
+/* TOP AND HEADER */
+.gold-line{height:5px;background:linear-gradient(90deg,#bd8b2d,#ffe7a7,#bd8b2d)}
+.topbar{background:#061c39;color:#dce8f6;font-size:11px}
+.topbar-inner{max-width:1320px;margin:auto;padding:8px 25px;display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+.topbar a{color:#ffe09a}
+.header{background:#fff;border-bottom:1px solid var(--line)}
+.header-inner{max-width:1320px;margin:auto;min-height:112px;padding:15px 28px;display:flex;align-items:center;gap:20px}
+.logo{
+ width:78px;height:78px;flex:none;border-radius:50%;
+ display:grid;place-items:center;position:relative;
+ background:radial-gradient(circle at 30% 25%,#236bb1,#082b59 70%);
+ border:4px solid var(--gold);color:#fff;
+ box-shadow:0 5px 18px #082b5930;
+}
+.logo:before{content:"";position:absolute;inset:5px;border:1px solid #ffe3a0;border-radius:50%}
+.logo strong{font-family:Georgia,serif;font-size:25px;letter-spacing:-2px;z-index:1}
+.logo small{position:absolute;bottom:12px;font-size:6px;letter-spacing:1px;color:#ffe4a4}
+.school-title{flex:1}
+.school-title .tagline{font-size:10px;letter-spacing:2px;text-transform:uppercase;color:#a47b2b;font-weight:800}
+.school-title h1{font:800 clamp(20px,2.6vw,31px) "Playfair Display",Georgia,serif;color:var(--navy);margin:4px 0}
+.school-title p{font-size:12px;color:var(--muted);margin:0}
+.header-contact{text-align:right;font-size:11px;color:var(--muted);line-height:1.9}
+.header-contact b{color:var(--navy);display:block;font-size:12px}
+
+/* NAVIGATION */
+.navbar{background:var(--navy);color:#fff;position:sticky;top:0;z-index:100;box-shadow:0 6px 18px #061d3d25}
+.nav-inner{max-width:1320px;margin:auto;padding:0 20px;min-height:59px;display:flex;align-items:center;gap:2px}
+.nav-links{display:flex;align-items:center;gap:1px;flex:1}
+.nav-links a{font-size:12px;font-weight:700;padding:21px 13px;color:#f0f5fb;white-space:nowrap;border-bottom:3px solid transparent}
+.nav-links a:hover,.nav-links a.active{background:#ffffff12;color:#ffdf93;border-bottom-color:var(--gold)}
+.nav-actions{display:flex;align-items:center;gap:8px}
+.nav-admission{border:1px solid var(--gold);background:#ffffff10;color:#ffe29a;border-radius:8px;padding:11px 15px;font-size:11px;font-weight:800}
+.menu-toggle{display:none;background:#ffffff15;border:1px solid #ffffff40;color:#fff;padding:9px 12px;border-radius:8px}
+
+/* NOTICE */
+.notice{background:#061d3d;color:#e9f1fa}
+.notice-inner{max-width:1320px;margin:auto;padding:9px 25px;display:flex;align-items:center;gap:13px;font-size:12px}
+.notice-label{background:#c73a42;color:#fff;font-weight:800;font-size:10px;padding:6px 10px;border-radius:3px;white-space:nowrap}
+.notice-message{overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+.notice-message strong{color:#ffe19a}
+
+/* HERO */
+.hero{height:550px;min-height:430px;position:relative;background:#061d3d;overflow:hidden}
+.hero-slide{position:absolute;inset:0;opacity:0;transition:opacity .8s ease;background-position:center;background-size:cover;display:flex;align-items:center}
+.hero-slide.active{opacity:1}
+.hero-slide:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(3,20,44,.88),rgba(3,25,54,.64) 52%,rgba(3,25,54,.12))}
+.hero-content{position:relative;z-index:2;width:min(1150px,90%);margin:auto;color:#fff}
+.hero-kicker{font-size:11px;letter-spacing:2.5px;text-transform:uppercase;color:#ffdf91;font-weight:800}
+.hero-kicker:before{content:"";display:inline-block;width:32px;height:2px;background:var(--gold);vertical-align:middle;margin-right:10px}
+.hero h2{font:800 clamp(37px,5.5vw,69px)/1.1 "Playfair Display",Georgia,serif;max-width:760px;margin:20px 0}
+.hero p{max-width:630px;font-size:15px;line-height:1.8;color:#e4edf8;margin:0 0 27px}
+.hero-buttons{display:flex;gap:12px;flex-wrap:wrap}
+.btn{border:0;border-radius:8px;padding:13px 19px;font-weight:800;font-size:12px;display:inline-flex;align-items:center;justify-content:center;gap:8px;transition:.2s}
+.btn-gold{background:var(--gold);color:#142b48}
+.btn-gold:hover{background:#f5d58a;transform:translateY(-2px)}
+.btn-outline{border:1px solid #ffffffa0;color:#fff;background:#ffffff12}
+.btn-outline:hover{background:#fff;color:var(--navy)}
+.hero-controls{position:absolute;right:5%;bottom:25px;display:flex;gap:9px;z-index:5}
+.hero-controls button{width:42px;height:42px;border:1px solid #ffffff9c;border-radius:50%;background:#061d3d99;color:#fff;font-size:22px}
+.hero-dots{position:absolute;left:5%;bottom:43px;display:flex;gap:7px;z-index:5}
+.hero-dots button{height:4px;width:22px;border:0;border-radius:8px;background:#ffffff80;padding:0}
+.hero-dots button.active{width:42px;background:var(--gold)}
+
+/* QUICK ACCESS */
+.quick-access{width:min(1160px,94%);margin:-31px auto 0;position:relative;z-index:10;display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.quick-card{background:#fff;border:1px solid var(--line);border-radius:12px;padding:18px;box-shadow:var(--shadow);display:flex;gap:12px;align-items:center;transition:.2s}
+.quick-card:hover{transform:translateY(-4px);border-color:#dfbd69}
+.quick-icon{width:43px;height:43px;flex:none;border-radius:11px;background:#eaf1fa;color:var(--blue);display:grid;place-items:center;font-size:20px}
+.quick-card b{display:block;font-size:12px;color:var(--navy)}
+.quick-card small{font-size:10px;color:var(--muted)}
+
+/* GENERAL CONTENT */
+.container{max-width:1180px;margin:auto;padding:55px 22px 75px}
+.section{margin-bottom:58px;scroll-margin-top:85px}
+.section-heading{display:flex;justify-content:space-between;align-items:end;gap:20px;margin-bottom:22px}
+.section-kicker{font-size:10px;color:#a17a2d;letter-spacing:2px;text-transform:uppercase;font-weight:800}
+.section-heading h2{font:700 clamp(25px,3vw,34px) "Playfair Display",Georgia,serif;color:var(--navy);margin:6px 0 0}
+.section-heading p{max-width:500px;font-size:12px;line-height:1.8;color:var(--muted);margin:0}
+.panel{background:#fff;border:1px solid var(--line);border-radius:var(--radius);box-shadow:0 7px 25px #082b590b;overflow:hidden}
+.panel-head{padding:18px 21px;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:10px}
+.panel-head h3{font-size:15px;color:var(--navy);margin:0}
+.panel-head span{font-size:10px;color:#a47b2b;font-weight:800}
+.announcement-layout{display:grid;grid-template-columns:1.45fr .85fr;gap:18px}
+.announcement{padding:17px 20px;display:flex;gap:14px;border-bottom:1px solid #edf1f6}
+.announcement:last-child{border:0}
+.announcement-date{background:#edf3fa;border-radius:8px;color:var(--navy);width:50px;flex:none;text-align:center;padding:8px 3px}
+.announcement-date b{display:block;font-size:18px}
+.announcement-date small{font-size:9px;text-transform:uppercase}
+.announcement h4{font-size:12px;color:#193b63;margin:2px 0 6px}
+.announcement p{font-size:11px;color:var(--muted);line-height:1.7;margin:0}
+.quick-links{padding:5px 20px 12px}
+.quick-links a{padding:13px 0;border-bottom:1px solid #edf1f6;display:flex;justify-content:space-between;font-size:11px;font-weight:700;color:#24476e}
+.quick-links a:last-child{border:0}
+.quick-links span{color:#b48a35;font-size:18px}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:center}
+.about-image{min-height:340px;border-radius:var(--radius);background:linear-gradient(0deg,#061d3d35,#061d3d05),url("https://images.unsplash.com/photo-1580582932707-520aed937b7b?auto=format&fit=crop&w=1200&q=85") center/cover;position:relative;box-shadow:var(--shadow)}
+.image-caption{position:absolute;bottom:18px;left:18px;background:#fff;padding:12px 15px;border-radius:7px;color:var(--navy);font-size:11px;font-weight:800}
+.about-copy h2{font:700 33px "Playfair Display",Georgia,serif;color:var(--navy);margin:8px 0}
+.about-copy p{font-size:12px;line-height:1.9;color:var(--muted)}
+.features{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:20px}
+.feature{background:#fff;border:1px solid var(--line);border-radius:8px;padding:12px;font-size:11px;font-weight:800;color:#21456f}
+.feature:before{content:"✓";color:#b58b37;margin-right:8px}
+.stats{background:linear-gradient(115deg,#061d3d,#15599a);border-radius:var(--radius);padding:28px;display:grid;grid-template-columns:repeat(4,1fr);color:#fff}
+.stat{text-align:center;border-right:1px solid #ffffff30}
+.stat:last-child{border:0}
+.stat strong{display:block;font:700 32px "Playfair Display",Georgia,serif;color:#ffdf91}
+.stat span{font-size:10px;color:#d8e6f5}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}
+.info-card{background:#fff;border:1px solid var(--line);border-radius:13px;overflow:hidden;transition:.2s}
+.info-card:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.info-image{height:160px;background-position:center;background-size:cover}
+.info-body{padding:18px}
+.info-body h3{font:700 18px "Playfair Display",Georgia,serif;color:var(--navy);margin:0 0 8px}
+.info-body p{font-size:11px;line-height:1.8;color:var(--muted);margin:0 0 12px}
+.text-link{font-size:11px;font-weight:800;color:#a47a2d}
+.two-columns{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.data-list{padding:5px 20px 15px}
+.data-row{display:flex;justify-content:space-between;gap:15px;padding:13px 0;border-bottom:1px solid #edf1f6;font-size:11px}
+.data-row:last-child{border:0}
+.data-row span{color:var(--muted);text-align:right}
+.data-row b{color:var(--navy)}
+
+/* INNER PAGE */
+.page-banner{background:linear-gradient(120deg,#061d3d,#15599a);color:#fff;padding:43px 22px}
+.page-banner-inner{max-width:1180px;margin:auto}
+.page-banner small{color:#ffdf91;letter-spacing:2px;text-transform:uppercase;font-size:10px;font-weight:800}
+.page-banner h2{font:700 36px "Playfair Display",Georgia,serif;margin:8px 0}
+.page-banner p{font-size:12px;color:#dce8f6;margin:0}
+.inner-container{max-width:1180px;margin:auto;padding:35px 22px 75px}
+.content-box{background:#fff;border:1px solid var(--line);border-radius:14px;padding:25px;margin-bottom:18px}
+.content-box h3{font:700 20px "Playfair Display",Georgia,serif;color:var(--navy);margin:0 0 12px}
+.content-box h4{font-size:13px;color:var(--navy);margin:20px 0 8px}
+.content-box p,.content-box li{font-size:12px;line-height:1.9;color:var(--muted)}
+.content-box ul{padding-left:20px}
+
+/* ADMISSION FORM */
+.form-shell{max-width:1000px;margin:auto}
+.form-intro{background:linear-gradient(110deg,#082b59,#15599a);color:#fff;padding:24px;border-radius:13px 13px 0 0}
+.form-intro h3{font:700 23px "Playfair Display",Georgia,serif;margin:0 0 6px}
+.form-intro p{font-size:11px;color:#dce9f8;line-height:1.7;margin:0}
+.form-toolbar{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;padding:16px 20px;background:#f8fafc;border:1px solid var(--line)}
+.form-toolbar .btn{padding:10px 13px;font-size:10px}
+.stepper{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;padding:22px;background:#fff;border:1px solid var(--line);border-top:0}
+.step{display:flex;align-items:center;gap:8px;color:#8b98a9;font-size:10px;font-weight:800}
+.step-number{width:29px;height:29px;border-radius:50%;display:grid;place-items:center;background:#e8edf3;color:#6b7a8d;flex:none}
+.step.active{color:var(--navy)}
+.step.active .step-number{background:var(--navy);color:#fff}
+.step.done .step-number{background:var(--green);color:#fff}
+.progress-track{height:5px;background:#e7edf4}
+.progress-fill{height:100%;width:20%;background:var(--gold);transition:.3s}
+.application-form{background:#fff;border:1px solid var(--line);border-top:0;padding:25px}
+.form-step{display:none}
+.form-step.active{display:block}
+.form-section-title{font:700 20px "Playfair Display",Georgia,serif;color:var(--navy);margin:0 0 5px}
+.form-section-desc{font-size:11px;color:var(--muted);margin:0 0 22px;line-height:1.7}
+.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:15px}
+.field{display:flex;flex-direction:column;gap:6px}
+.field.full{grid-column:1/-1}
+.field label{font-size:10px;font-weight:800;color:#40546d}
+.field label .required{color:var(--red)}
+.field input,.field select,.field textarea{width:100%;border:1px solid #dce4ed;border-radius:7px;background:#fbfcfe;padding:12px;font-size:11px;color:var(--ink);outline:none}
+.field input:focus,.field select:focus,.field textarea:focus{border-color:#4284c6;box-shadow:0 0 0 3px #4284c61a}
+.field textarea{min-height:85px;resize:vertical}
+.field small{font-size:9px;color:#8793a2;line-height:1.5}
+.form-navigation{display:flex;justify-content:space-between;gap:10px;margin-top:25px;padding-top:18px;border-top:1px solid var(--line)}
+.form-navigation .btn{min-width:125px}
+.btn-blue{background:var(--navy);color:#fff}
+.btn-blue:hover{background:var(--blue)}
+.btn-light{background:#edf2f7;color:#31465f}
+.notice-box{background:#fff8e7;border:1px solid #f0dfb5;color:#76571d;padding:13px 15px;border-radius:8px;font-size:10px;line-height:1.7;margin:15px 0}
+.review-table{width:100%;border-collapse:collapse;font-size:11px}
+.review-table th,.review-table td{padding:11px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+.review-table th{width:38%;color:var(--navy);background:#f7f9fc}
+.review-table td{color:#56677b;overflow-wrap:anywhere}
+.consent-row{display:flex;align-items:flex-start;gap:10px;font-size:10px;line-height:1.7;color:#53657a;margin:17px 0}
+.consent-row input{margin-top:2px}
+.download-panel{background:#f5f8fc;border:1px solid var(--line);border-radius:10px;padding:16px;margin:18px 0}
+.download-panel h4{margin:0 0 7px;color:var(--navy);font-size:12px}
+.download-panel p{margin:0 0 12px;color:var(--muted);font-size:10px;line-height:1.7}
+.download-buttons{display:flex;gap:9px;flex-wrap:wrap}
+.form-status{font-size:11px;color:var(--green);margin-top:12px;line-height:1.6}
+
+/* CONTACT */
+.contact-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:18px}
+.contact-info{padding:22px}
+.contact-item{display:flex;gap:12px;margin:17px 0}
+.contact-icon{width:39px;height:39px;border-radius:9px;background:#edf3fa;color:var(--blue);display:grid;place-items:center;flex:none}
+.contact-item b{display:block;color:var(--navy);font-size:11px;margin-bottom:4px}
+.contact-item span,.contact-item a{font-size:11px;color:var(--muted);line-height:1.6}
+.contact-form{padding:22px}
+.contact-form .form-grid{gap:12px}
+
+/* FOOTER */
+.footer{background:#061a35;color:#dce7f4;padding:45px 22px 18px}
+.footer-grid{max-width:1180px;margin:auto;display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:25px}
+.footer h3{font:700 17px "Playfair Display",Georgia,serif;color:#fff;margin:0 0 13px}
+.footer p,.footer a{font-size:10px;color:#b7c9dd;line-height:2}
+.footer a{display:block}
+.footer a:hover{color:#ffdf91}
+.footer-bottom{max-width:1180px;margin:28px auto 0;padding-top:15px;border-top:1px solid #ffffff22;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:9px;color:#8da4bf}
+.footer-bottom a{color:#ffdf91;display:inline}
+.back-top{position:fixed;right:18px;bottom:18px;width:42px;height:42px;border:0;border-radius:50%;background:var(--gold);color:var(--navy);font-size:20px;box-shadow:var(--shadow);z-index:50;display:none}
+
+/* PRINT */
+@media print{
+ body{background:#fff}
+ .topbar,.navbar,.notice,.footer,.back-top,.form-toolbar,.stepper,.progress-track,.form-navigation,.hero-controls,.hero-dots{display:none!important}
+ .header-inner{min-height:auto}
+ .page-banner{background:#fff;color:#111;padding:10px}
+ .page-banner h2,.page-banner p{color:#111}
+ .inner-container{padding:10px}
+ .content-box,.application-form,.panel{box-shadow:none;border:1px solid #ccc}
+ .form-step{display:block!important;page-break-inside:avoid}
+ .form-shell{max-width:100%}
+ .form-intro{background:#fff;color:#111;border:1px solid #777}
+ .form-intro p{color:#333}
+}
+
+/* RESPONSIVE */
+@media(max-width:1050px){
+ .nav-links a{padding:20px 8px;font-size:10px}
+ .nav-admission{font-size:10px;padding:10px}
+}
+@media(max-width:850px){
+ .header-contact{display:none}
+ .nav-inner{padding:9px 15px;flex-wrap:wrap}
+ .menu-toggle{display:block;margin-left:auto}
+ .nav-links{display:none;flex-basis:100%;flex-direction:column;align-items:stretch}
+ .nav-links.open{display:flex}
+ .nav-links a{padding:12px 10px;font-size:12px}
+ .nav-actions{margin-left:auto}
+ .quick-access{grid-template-columns:repeat(2,1fr)}
+ .announcement-layout,.about-grid,.contact-grid{grid-template-columns:1fr}
+ .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media(max-width:600px){
+ .topbar-inner{padding:8px 13px}
+ .header-inner{padding:12px 14px;gap:12px;min-height:80px}
+ .logo{width:58px;height:58px}
+ .logo strong{font-size:19px}
+ .logo small{font-size:5px;bottom:8px}
+ .school-title .tagline{font-size:7px;letter-spacing:1px}
+ .school-title h1{font-size:17px}
+ .school-title p{font-size:9px}
+ .nav-admission{padding:9px;font-size:9px}
+ .notice-inner{padding:8px 12px;font-size:10px}
+ .hero{height:500px;min-height:0}
+ .hero-content{width:88%}
+ .hero h2{font-size:39px}
+ .hero p{font-size:12px}
+ .quick-access{width:94%;gap:8px}
+ .quick-card{padding:12px 9px;gap:8px}
+ .quick-icon{width:34px;height:34px;font-size:16px}
+ .quick-card b{font-size:10px}
+ .quick-card small{font-size:8px}
+ .container{padding:42px 14px 55px}
+ .section-heading{display:block}
+ .section-heading p{margin-top:10px}
+ .stats{grid-template-columns:1fr 1fr;gap:18px;padding:20px}
+ .stat:nth-child(2){border:0}
+ .stat strong{font-size:26px}
+ .cards,.two-columns{grid-template-columns:1fr}
+ .form-grid{grid-template-columns:1fr}
+ .field.full{grid-column:auto}
+ .stepper{gap:3px;padding:13px 8px}
+ .step{display:flex;flex-direction:column;gap:4px;text-align:center;font-size:8px}
+ .step-number{width:25px;height:25px}
+ .application-form{padding:17px}
+ .form-intro{padding:18px}
+ .form-intro h3{font-size:19px}
+ .form-toolbar{padding:12px}
+ .form-toolbar .btn{font-size:9px}
+ .form-navigation .btn{min-width:0;flex:1}
+ .footer-grid{grid-template-columns:1fr 1fr;gap:18px}
+ .footer-grid>div:first-child{grid-column:1/-1}
+ .page-banner h2{font-size:29px}
+ .inner-container{padding:22px 13px 55px}
+ .content-box{padding:17px}
+}
+</style>
+</head>
+
+<body>
+<div class="gold-line"></div>
+
+<div class="topbar">
+ <div class="topbar-inner">
+  <span>Welcome to Shree Baba Dihibhar Study Circle</span>
+  <span>✉ <a href="mailto:rsynepal@gmail.com">rsynepal@gmail.com</a> &nbsp; | &nbsp; ☎ <a href="tel:9811774276">9811774276</a></span>
+ </div>
+</div>
+
+<header class="header">
+ <div class="header-inner">
+  <div class="logo"><strong>SB</strong><small>STUDY CIRCLE</small></div>
+  <div class="school-title">
+   <div class="tagline">Knowledge • Character • Excellence</div>
+   <h1>Shree Baba Dihibhar Study Circle</h1>
+   <p>Nargho-3, Rajgarh Rural Municipality, Saptari, Nepal</p>
+  </div>
+  <div class="header-contact">
+   <b>Learning Today, Leading Tomorrow</b>
+   Principal: Agni Deo Yadav<br>
+   School Office: 9811774276
+  </div>
+ </div>
+</header>
+
+<nav class="navbar">
+ <div class="nav-inner">
+  <button class="menu-toggle" id="menuToggle">☰ Menu</button>
+  <div class="nav-links" id="navLinks">
+   <a href="#home" data-page="home" class="active">Home</a>
+   <a href="#about" data-page="about">About Us</a>
+   <a href="#academics" data-page="academics">Academics</a>
+   <a href="#departments" data-page="departments">Departments</a>
+   <a href="#admission" data-page="admission">Admission</a>
+   <a href="#notices" data-page="notices">Notices</a>
+   <a href="#gallery" data-page="gallery">Gallery</a>
+   <a href="#results" data-page="results">Results</a>
+   <a href="#downloads" data-page="downloads">Downloads</a>
+   <a href="#contact" data-page="contact">Contact</a>
+  </div>
+  <div class="nav-actions">
+   <a class="nav-admission" href="#admission" data-page="admission">✦ APPLY FOR ADMISSION</a>
+  </div>
+ </div>
+</nav>
+
+<div class="notice">
+ <div class="notice-inner">
+  <span class="notice-label">● NOTICE</span>
+  <div class="notice-message"><strong>Admission Enquiry:</strong> Contact the school administration for current admission availability, class details and requirements. Phone: 9811774276.</div>
+ </div>
+</div>
+
+<!-- HOME PAGE -->
+<div id="homePage">
+
+ <section class="hero">
+  <article class="hero-slide active" style="background-image:url('https://images.unsplash.com/photo-1562774053-701939374585?auto=format&fit=crop&w=1900&q=90')">
+   <div class="hero-content">
+    <div class="hero-kicker">A place to learn and grow</div>
+    <h2>Welcome to Our Study Circle</h2>
+    <p>Building strong foundations through quality learning, positive values, confidence and a supportive educational environment.</p>
+    <div class="hero-buttons">
+     <a class="btn btn-gold" href="#admission" data-page="admission">Admission Enquiry ↗</a>
+     <a class="btn btn-outline" href="#about" data-page="about">Discover Our School</a>
+    </div>
+   </div>
+  </article>
+
+  <article class="hero-slide" style="background-image:url('https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=1900&q=90')">
+   <div class="hero-content">
+    <div class="hero-kicker">Curiosity • Confidence • Creativity</div>
+    <h2>Every Student Can Achieve Greatness</h2>
+    <p>We encourage students to explore ideas, ask questions, think independently and develop skills for a brighter future.</p>
+    <div class="hero-buttons">
+     <a class="btn btn-gold" href="#academics" data-page="academics">Explore Academics ↗</a>
+    </div>
+   </div>
+  </article>
+
+  <article class="hero-slide" style="background-image:url('https://images.unsplash.com/photo-1529390079861-591de354faf5?auto=format&fit=crop&w=1900&q=90')">
+   <div class="hero-content">
+    <div class="hero-kicker">Together we succeed</div>
+    <h2>Learning With Purpose</h2>
+    <p>A positive learning community where discipline, respect and consistent effort help learners move forward.</p>
+    <div class="hero-buttons">
+     <a class="btn btn-gold" href="#contact" data-page="contact">Contact Our School ↗</a>
+    </div>
+   </div>
+  </article>
+
+  <div class="hero-dots">
+   <button class="active" aria-label="Slide 1"></button>
+   <button aria-label="Slide 2"></button>
+   <button aria-label="Slide 3"></button>
+  </div>
+  <div class="hero-controls">
+   <button id="previousSlide" aria-label="Previous slide">‹</button>
+   <button id="nextSlide" aria-label="Next slide">›</button>
+  </div>
+ </section>
+
+ <div class="quick-access">
+  <a class="quick-card" href="#admission" data-page="admission">
+   <span class="quick-icon">✎</span><span><b>Admission Form</b><small>Apply or download form</small></span>
+  </a>
+  <a class="quick-card" href="#notices" data-page="notices">
+   <span class="quick-icon">▤</span><span><b>Latest Notices</b><small>School announcements</small></span>
+  </a>
+  <a class="quick-card" href="#academics" data-page="academics">
+   <span class="quick-icon">▣</span><span><b>Academics</b><small>Classes 1 to 10</small></span>
+  </a>
+  <a class="quick-card" href="#downloads" data-page="downloads">
+   <span class="quick-icon">⇩</span><span><b>Downloads</b><small>Admission documents</small></span>
+  </a>
+ </div>
+
+ <main class="container">
+
+  <section class="section" id="homeAnnouncements">
+   <div class="section-heading">
+    <div><div class="section-kicker">Stay informed</div><h2>Announcements & Quick Links</h2></div>
+    <p>Important school information and useful destinations for students, parents and visitors.</p>
+   </div>
+   <div class="announcement-layout">
+    <div class="panel">
+     <div class="panel-head"><h3>Important Announcements</h3><span>SCHOOL UPDATES</span></div>
+     <div class="announcement">
+      <div class="announcement-date"><b>01</b><small>Notice</small></div>
+      <div><h4>Admission Information</h4><p>For current admission availability, class details and required documents, please contact the school administration directly.</p></div>
+     </div>
+     <div class="announcement">
+      <div class="announcement-date"><b>02</b><small>Parents</small></div>
+      <div><h4>Parent and Guardian Support</h4><p>Parents and guardians may contact the school for academic guidance and student-related enquiries.</p></div>
+     </div>
+     <div class="announcement">
+      <div class="announcement-date"><b>03</b><small>Students</small></div>
+      <div><h4>Learning and Study Updates</h4><p>Students are encouraged to maintain regular study habits, punctuality and respectful behaviour.</p></div>
+     </div>
+    </div>
+    <aside class="panel">
+     <div class="panel-head"><h3>Quick Links</h3><span>EXPLORE</span></div>
+     <div class="quick-links">
+      <a href="#admission" data-page="admission">Admission Enquiry <span>›</span></a>
+      <a href="#academics" data-page="academics">Classes & Academics <span>›</span></a>
+      <a href="#departments" data-page="departments">Subjects & Departments <span>›</span></a>
+      <a href="#results" data-page="results">Results Information <span>›</span></a>
+      <a href="#calendar" data-page="calendar">Academic Calendar <span>›</span></a>
+      <a href="#contact" data-page="contact">Contact Administration <span>›</span></a>
+     </div>
+    </aside>
+   </div>
+  </section>
+
+  <section class="section" id="homeAbout">
+   <div class="about-grid">
+    <div class="about-image"><div class="image-caption">A community of learners</div></div>
+    <div class="about-copy">
+     <div class="section-kicker">Who we are</div>
+     <h2>Education for a Brighter Tomorrow</h2>
+     <p>Shree Baba Dihibhar Study Circle is an educational institution serving learners in Nargho-3, Rajgarh Rural Municipality, Saptari, Nepal.</p>
+     <p>Our aim is to support students with a strong academic foundation and encourage responsibility, confidence, curiosity and respect.</p>
+     <div class="features">
+      <div class="feature">Supportive learning</div>
+      <div class="feature">Strong foundations</div>
+      <div class="feature">Positive values</div>
+      <div class="feature">Student development</div>
+     </div>
+     <p><a class="text-link" href="#about" data-page="about">Discover our institution ↗</a></p>
+    </div>
+   </div>
+  </section>
+
+  <section class="section">
+   <div class="stats">
+    <div class="stat"><strong>1–10</strong><span>Classes supported</span></div>
+    <div class="stat"><strong>360°</strong><span>Holistic development</span></div>
+    <div class="stat"><strong>∞</strong><span>Potential to learn</span></div>
+    <div class="stat"><strong>1</strong><span>Learning community</span></div>
+   </div>
+  </section>
+
+  <section class="section" id="homeAcademics">
+   <div class="section-heading">
+    <div><div class="section-kicker">Learning pathways</div><h2>Academic Programme</h2></div>
+    <p>Learning support for students across school-level classes. Contact the administration for current class and subject details.</p>
+   </div>
+   <div class="cards">
+    <article class="info-card">
+     <div class="info-image" style="background-image:url('https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=900&q=80')"></div>
+     <div class="info-body"><h3>Foundational Learning</h3><p>Building literacy, numeracy, curiosity and essential skills that support future learning.</p><a class="text-link" href="#academics" data-page="academics">Explore ↗</a></div>
+    </article>
+    <article class="info-card">
+     <div class="info-image" style="background-image:url('https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=900&q=80')"></div>
+     <div class="info-body"><h3>Middle School Learning</h3><p>Developing subject understanding, independent thinking and confidence through practice.</p><a class="text-link" href="#academics" data-page="academics">Explore ↗</a></div>
+    </article>
+    <article class="info-card">
+     <div class="info-image" style="background-image:url('https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=900&q=80')"></div>
+     <div class="info-body"><h3>Secondary Preparation</h3><p>Encouraging focused study, responsibility and preparation for academic milestones.</p><a class="text-link" href="#academics" data-page="academics">Explore ↗</a></div>
+    </article>
+   </div>
+  </section>
+
+  <section class="section">
+   <div class="section-heading">
+    <div><div class="section-kicker">Explore subjects</div><h2>Learning Areas</h2></div>
+    <p>Contact the school to confirm exact subjects and offerings for each class.</p>
+   </div>
+   <div class="cards">
+    <article class="info-card"><div class="info-body"><h3>Languages</h3><p>Reading, writing, communication and expression.</p></div></article>
+    <article class="info-card"><div class="info-body"><h3>Mathematics</h3><p>Logical reasoning, problem-solving and numerical skills.</p></div></article>
+    <article class="info-card"><div class="info-body"><h3>Science & Technology</h3><p>Observation, exploration and understanding the world.</p></div></article>
+   </div>
+  </section>
+
+ </main>
+</div>
+
+<!-- INNER PAGES ARE LOADED HERE -->
+<div id="innerPage" class="hidden">
+ <section class="page-banner">
+  <div class="page-banner-inner">
+   <small>Shree Baba Dihibhar Study Circle</small>
+   <h2 id="pageTitle">About Us</h2>
+   <p id="pageSubtitle">Learn more about our institution.</p>
+  </div>
+ </section>
+ <main class="inner-container" id="pageContent"></main>
+</div>
+
+<!-- FOOTER -->
+<footer class="footer">
+ <div class="footer-grid">
+  <div>
+   <h3>Shree Baba Dihibhar Study Circle</h3>
+   <p>Learning with purpose. Growing with values. Preparing learners for tomorrow.</p>
+   <p>Nargho-3, Rajgarh Rural Municipality,<br>Saptari, Nepal</p>
+  </div>
+  <div>
+   <h3>Explore</h3>
+   <a href="#home" data-page="home">Home</a>
+   <a href="#about" data-page="about">About Us</a>
+   <a href="#academics" data-page="academics">Academics</a>
+   <a href="#admission" data-page="admission">Admission</a>
+   <a href="#notices" data-page="notices">Notices</a>
+  </div>
+  <div>
+   <h3>Information</h3>
+   <a href="#calendar" data-page="calendar">Academic Calendar</a>
+   <a href="#results" data-page="results">Results</a>
+   <a href="#gallery" data-page="gallery">Gallery</a>
+   <a href="#downloads" data-page="downloads">Downloads</a>
+   <a href="#privacy" data-page="privacy">Privacy Policy</a>
+  </div>
+  <div>
+   <h3>Contact</h3>
+   <a href="tel:9811774276">School: 9811774276</a>
+   <a href="mailto:rsynepal@gmail.com">rsynepal@gmail.com</a>
+   <a href="#developer" data-page="developer">Website Developer</a>
+   <p>For school information, please contact the administration.</p>
+  </div>
+ </div>
+ <div class="footer-bottom">
+  <span>© <span id="year"></span> Shree Baba Dihibhar Study Circle. All rights reserved.</span>
+  <span>Website developed by <a href="#developer" data-page="developer">Rabishankar Yadav</a></span>
+ </div>
+</footer>
+
+<button class="back-top" id="backTop" aria-label="Back to top">↑</button>
+
+<script>
+/* ==========================================================
+   SCHOOL WEBSITE PAGE CONTENT
+========================================================== */
+
+const pageData = {
+
+about:{
+ title:"About Our Study Circle",
+ subtitle:"Our purpose, values and commitment to learning.",
+ html:`
+ <div class="content-box">
+  <h3>Welcome to Shree Baba Dihibhar Study Circle</h3>
+  <p>Shree Baba Dihibhar Study Circle is located in Nargho-3, Rajgarh Rural Municipality, Saptari, Nepal. We aim to provide a positive educational environment where learners can build knowledge, develop good habits and grow into responsible citizens.</p>
+  <h4>Our Vision</h4>
+  <p>To encourage confident, capable and thoughtful learners who contribute positively to their families, communities and society.</p>
+  <h4>Our Mission</h4>
+  <ul>
+   <li>Support strong academic foundations and lifelong learning.</li>
+   <li>Encourage discipline, respect, honesty and responsibility.</li>
+   <li>Promote curiosity, creativity and independent thinking.</li>
+   <li>Work constructively with parents and guardians.</li>
+  </ul>
+  <h4>Principal</h4>
+  <p><b>Agni Deo Yadav</b></p>
+ </div>`
+},
+
+academics:{
+ title:"Academics",
+ subtitle:"Learning support across Classes 1 to 10.",
+ html:`
+ <div class="content-box">
+  <h3>Academic Levels</h3>
+  <p>The institution's stated class range is Classes 1–10. For current class availability, curriculum details, subject combinations, school timings and teaching arrangements, please contact the administration.</p>
+  <h4>Our learning approach</h4>
+  <ul>
+   <li>Foundational learning and essential skills.</li>
+   <li>Subject understanding and regular practice.</li>
+   <li>Study habits, confidence and responsibility.</li>
+   <li>Preparation for school-level examinations.</li>
+  </ul>
+ </div>
+ <div class="content-box">
+  <h3>Academic Enquiry</h3>
+  <p>For class-wise details and current academic information, contact the school office at <b>9811774276</b>.</p>
+  <a class="btn btn-gold" href="#contact" data-page="contact">Contact Administration ↗</a>
+ </div>`
+},
+
+departments:{
+ title:"Departments & Subjects",
+ subtitle:"Learning areas that support a broad education.",
+ html:`
+ <div class="content-box">
+  <h3>Learning Areas</h3>
+  <p>Languages, Mathematics, Science, Social Studies, Computer Education and creative learning are common areas of school study. Please contact the school to confirm the exact subjects and offerings for each class.</p>
+ </div>
+ <div class="cards">
+  <article class="info-card"><div class="info-body"><h3>Languages</h3><p>Reading, writing and communication.</p></div></article>
+  <article class="info-card"><div class="info-body"><h3>Mathematics</h3><p>Logical thinking and problem-solving.</p></div></article>
+  <article class="info-card"><div class="info-body"><h3>Science</h3><p>Observation and exploration.</p></div></article>
+  <article class="info-card"><div class="info-body"><h3>Social Studies</h3><p>Community, culture and citizenship.</p></div></article>
+  <article class="info-card"><div class="info-body"><h3>Computer Education</h3><p>Digital awareness and computer knowledge.</p></div></article>
+  <article class="info-card"><div class="info-body"><h3>Creative Learning</h3><p>Creativity, collaboration and confidence.</p></div></article>
+ </div>`
+},
+
+admission:{
+ title:"Admission Portal",
+ subtitle:"Professional student admission enquiry and application form.",
+ html:`
+ <div class="form-shell">
+  <div class="form-intro">
+   <h3>Student Admission Application</h3>
+   <p>SHREE BABA DIHIBHAR STUDY CIRCLE · NARGHO-3, RAJGARH, SAPTARI, NEPAL<br>
+   Complete the form carefully. Fields marked with * are required. Review all information before downloading your application.</p>
+  </div>
+
+  <div class="form-toolbar">
+   <div>
+    <b style="font-size:11px;color:#183b63">APPLICATION DOCUMENTS</b>
+    <div style="font-size:9px;color:#718197;margin-top:4px">Download a blank form or save your completed application.</div>
+   </div>
+   <div class="download-buttons">
+    <button type="button" class="btn btn-light" id="downloadBlank">⇩ Blank Form</button>
+    <button type="button" class="btn btn-light" id="printForm">▤ Print / Save PDF</button>
+   </div>
+  </div>
+
+  <div class="stepper" id="stepper">
+   <div class="step active"><span class="step-number">1</span><span>Student</span></div>
+   <div class="step"><span class="step-number">2</span><span>Guardian</span></div>
+   <div class="step"><span class="step-number">3</span><span>Academic</span></div>
+   <div class="step"><span class="step-number">4</span><span>Address</span></div>
+   <div class="step"><span class="step-number">5</span><span>Review</span></div>
+  </div>
+  <div class="progress-track"><div class="progress-fill" id="progressFill"></div></div>
+
+  <form id="admissionForm" class="application-form">
+
+   <!-- STEP 1 -->
+   <section class="form-step active" data-step="0">
+    <h3 class="form-section-title">01. Student Information</h3>
+    <p class="form-section-desc">Enter the student's basic details exactly as they should appear on the application.</p>
+    <div class="form-grid">
+     <div class="field full">
+      <label>Student's Full Name <span class="required">*</span></label>
+      <input name="studentName" required maxlength="100" placeholder="Enter full name">
+     </div>
+     <div class="field">
+      <label>Date of Birth <span class="required">*</span></label>
+      <input name="dob" type="date" required>
+      <small>Enter the date in the calendar format shown.</small>
+     </div>
+     <div class="field">
+      <label>Preferred Language</label>
+      <select name="language">
+       <option value="">Select language</option>
+       <option>English</option>
+       <option>Nepali</option>
+       <option>Maithili</option>
+       <option>Other</option>
+      </select>
+     </div>
+     <div class="field">
+      <label>Student's Contact Number (optional)</label>
+      <input name="studentPhone" type="tel" maxlength="20" placeholder="Phone number, if applicable">
+     </div>
+     <div class="field">
+      <label>Student's Email (optional)</label>
+      <input name="studentEmail" type="email" maxlength="100" placeholder="Email address, if applicable">
+     </div>
+    </div>
+    <div class="notice-box">Please enter accurate information. Do not upload identity documents or share sensitive identification numbers through this demonstration form.</div>
+   </section>
+
+   <!-- STEP 2 -->
+   <section class="form-step" data-step="1">
+    <h3 class="form-section-title">02. Parent / Guardian Information</h3>
+    <p class="form-section-desc">Provide contact information for the parent or legal guardian responsible for the admission enquiry.</p>
+    <div class="form-grid">
+     <div class="field">
+      <label>Father's Name</label>
+      <input name="fatherName" maxlength="100" placeholder="Father's full name">
+     </div>
+     <div class="field">
+      <label>Mother's Name</label>
+      <input name="motherName" maxlength="100" placeholder="Mother's full name">
+     </div>
+     <div class="field">
+      <label>Guardian's Full Name <span class="required">*</span></label>
+      <input name="guardianName" required maxlength="100" placeholder="Parent or guardian name">
+     </div>
+     <div class="field">
+      <label>Relationship to Student <span class="required">*</span></label>
+      <select name="relationship" required>
+       <option value="">Select relationship</option>
+       <option>Father</option>
+       <option>Mother</option>
+       <option>Legal Guardian</option>
+       <option>Other</option>
+      </select>
+     </div>
+     <div class="field">
+      <label>Guardian's Mobile Number <span class="required">*</span></label>
+      <input name="guardianPhone" type="tel" required maxlength="20" placeholder="Active contact number">
+     </div>
+     <div class="field">
+      <label>Alternative Phone Number</label>
+      <input name="alternativePhone" type="tel" maxlength="20" placeholder="Optional alternate number">
+     </div>
+     <div class="field full">
+      <label>Guardian's Email Address</label>
+      <input name="guardianEmail" type="email" maxlength="100" placeholder="Email address">
+     </div>
+    </div>
+   </section>
+
+   <!-- STEP 3 -->
+   <section class="form-step" data-step="2">
+    <h3 class="form-section-title">03. Academic Information</h3>
+    <p class="form-section-desc">Provide the academic details relevant to the requested admission.</p>
+    <div class="form-grid">
+     <div class="field">
+      <label>Academic Year <span class="required">*</span></label>
+      <select name="academicYear" required>
+       <option value="">Select academic year</option>
+       <option>2083 BS</option>
+       <option>2084 BS</option>
+       <option>2085 BS</option>
+       <option>Other / To be confirmed</option>
+      </select>
+     </div>
+     <div class="field">
+      <label>Class Applying For <span class="required">*</span></label>
+      <select name="classApplying" required>
+       <option value="">Select class</option>
+       <option>Class 1</option><option>Class 2</option>
+       <option>Class 3</option><option>Class 4</option>
+       <option>Class 5</option><option>Class 6</option>
+       <option>Class 7</option><option>Class 8</option>
+       <option>Class 9</option><option>Class 10</option>
+      </select>
+     </div>
+     <div class="field">
+      <label>Previous School Name</label>
+      <input name="previousSchool" maxlength="150" placeholder="Previous school, if applicable">
+     </div>
+     <div class="field">
+      <label>Last Class Completed</label>
+      <select name="lastClass">
+       <option value="">Select class</option>
+       <option>Not applicable</option>
+       <option>Class 1</option><option>Class 2</option>
+       <option>Class 3</option><option>Class 4</option>
+       <option>Class 5</option><option>Class 6</option>
+       <option>Class 7</option><option>Class 8</option>
+       <option>Class 9</option><option>Class 10</option>
+      </select>
+     </div>
+     <div class="field">
+      <label>Admission Category</label>
+      <select name="admissionCategory">
+       <option>Regular Admission Enquiry</option>
+       <option>Transfer from Another School</option>
+       <option>Re-admission Enquiry</option>
+       <option>Other</option>
+      </select>
+     </div>
+     <div class="field">
+      <label>Preferred Visit Date</label>
+      <input name="visitDate" type="date">
+     </div>
+     <div class="field full">
+      <label>Additional Academic Information</label>
+      <textarea name="academicNotes" maxlength="1000" placeholder="Optional information relevant to the admission enquiry"></textarea>
+     </div>
+    </div>
+   </section>
+
+   <!-- STEP 4 -->
+   <section class="form-step" data-step="3">
+    <h3 class="form-section-title">04. Address & Declaration</h3>
+    <p class="form-section-desc">Enter the student's general residential address and review the declaration.</p>
+    <div class="form-grid">
+     <div class="field">
+      <label>Province</label>
+      <select name="province">
+       <option value="">Select province</option>
+       <option>Koshi Province</option>
+       <option>Madhesh Province</option>
+       <option>Bagmati Province</option>
+       <option>Gandaki Province</option>
+       <option>Lumbini Province</option>
+       <option>Karnali Province</option>
+       <option>Sudurpashchim Province</option>
+      </select>
+     </div>
+     <div class="field">
+      <label>District</label>
+      <input name="district" value="Saptari" maxlength="80">
+     </div>
+     <div class="field">
+      <label>Municipality / Rural Municipality</label>
+      <input name="municipality" value="Rajgarh Rural Municipality" maxlength="100">
+     </div>
+     <div class="field">
+      <label>Ward Number</label>
+      <input name="ward" maxlength="20" placeholder="Ward number">
+     </div>
+     <div class="field full">
+      <label>Village / Tole / General Address</label>
+      <textarea name="address" maxlength="500" placeholder="Enter general residential address"></textarea>
+     </div>
+    </div>
+    <div class="notice-box">
+     <b>Declaration:</b> The parent or guardian confirms that the information entered in this application is accurate to the best of their knowledge. The school may request appropriate supporting documents during an in-person verification process.
+    </div>
+    <label class="consent-row">
+     <input type="checkbox" name="declaration" required>
+     <span>I confirm that I am the parent or guardian, or I have permission to make this admission enquiry, and that the information supplied is accurate.</span>
+    </label>
+   </section>
+
+   <!-- STEP 5 -->
+   <section class="form-step" data-step="4">
+    <h3 class="form-section-title">05. Review Your Application</h3>
+    <p class="form-section-desc">Review your information carefully before downloading or printing the completed form.</p>
+    <div id="reviewContent"></div>
+    <div class="download-panel">
+     <h4>Download Your Completed Application</h4>
+     <p>Download a personal copy of the completed form as an HTML document. You can open it in a browser, print it, or save it as a PDF. This website does not automatically send the application to the school.</p>
+     <div class="download-buttons">
+      <button type="button" class="btn btn-gold" id="downloadCompleted">⇩ Download Completed Form</button>
+      <button type="button" class="btn btn-blue" id="printCompleted">▤ Print / Save as PDF</button>
+     </div>
+     <div class="form-status" id="applicationStatus" role="status"></div>
+    </div>
+   </section>
+
+   <div class="form-navigation">
+    <button type="button" class="btn btn-light" id="previousStep">← Previous</button>
+    <button type="button" class="btn btn-blue" id="nextStep">Continue →</button>
+   </div>
+  </form>
+ </div>`
+},
+
+notices:{
+ title:"Notices & Announcements",
+ subtitle:"Official school updates and important information.",
+ html:`
+ <div class="content-box">
+  <h3>School Notices</h3>
+  <p>No dated official notices have been provided for publication yet. For current admission updates, school timings, holidays and events, please contact the administration at <b>9811774276</b>.</p>
+  <h4>Important Information</h4>
+  <ul>
+   <li>Contact the school for current admission availability.</li>
+   <li>Confirm class timings and examination dates with the administration.</li>
+   <li>Follow official school communication for updated announcements.</li>
+  </ul>
+ </div>`
+},
+
+gallery:{
+ title:"Gallery",
+ subtitle:"A glimpse of learning and school life.",
+ html:`
+ <div class="content-box">
+  <h3>Photo Gallery</h3>
+  <p>The photographs below are sample educational images. Replace them with authorised photographs of the actual school before publishing this website.</p>
+ </div>
+ <div class="cards">
+  <article class="info-card"><div class="info-image" style="background-image:url('https://images.unsplash.com/photo-1580582932707-520aed937b7b?auto=format&fit=crop&w=900&q=80')"></div><div class="info-body"><h3>Learning Environment</h3></div></article>
+  <article class="info-card"><div class="info-image" style="background-image:url('https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=900&q=80')"></div><div class="info-body"><h3>Classroom Learning</h3></div></article>
+  <article class="info-card"><div class="info-image" style="background-image:url('https://images.unsplash.com/photo-1529390079861-591de354faf5?auto=format&fit=crop&w=900&q=80')"></div><div class="info-body"><h3>Student Activities</h3></div></article>
+ </div>`
+},
+
+results:{
+ title:"Results & Achievements",
+ subtitle:"For verified student results, contact the school office.",
+ html:`
+ <div class="content-box">
+  <h3>Student Results</h3>
+  <p>Results and report cards are private student records. Parents or guardians can request them from the school administration. Official achievements can be added here after the school verifies and approves the information for publication.</p>
+  <h4>Result Enquiry</h4>
+  <p>Contact the school office for information about examination results and report cards.</p>
+  <a class="btn btn-gold" href="#contact" data-page="contact">Contact Administration ↗</a>
+ </div>`
+},
+
+calendar:{
+ title:"Academic Calendar",
+ subtitle:"Important academic dates and school activities.",
+ html:`
+ <div class="content-box">
+  <h3>Academic Calendar Information</h3>
+  <div class="data-list">
+   <div class="data-row"><b>Admission Period</b><span>Generally during Baisakh; confirm current dates</span></div>
+   <div class="data-row"><b>Class Schedule</b><span>Contact the school office</span></div>
+   <div class="data-row"><b>Examinations</b><span>As per the school's published schedule</span></div>
+   <div class="data-row"><b>Holidays and Events</b><span>Announced through official school notices</span></div>
+  </div>
+  <p>Dates may change. Please confirm the current calendar with the administration.</p>
+ </div>`
+},
+
+downloads:{
+ title:"Downloads Centre",
+ subtitle:"Admission forms and useful school documents.",
+ html:`
+ <div class="content-box">
+  <h3>Admission Application Form</h3>
+  <p>Download a blank, fillable admission application document. Open the downloaded file in your browser, complete the fields, and print or save it as PDF.</p>
+  <button class="btn btn-gold" id="downloadBlankPage">⇩ Download Blank Admission Form</button>
+ </div>
+ <div class="content-box">
+  <h3>Completed Application</h3>
+  <p>To create a completed application, visit the Admission Portal and complete all five steps.</p>
+  <a class="btn btn-blue" href="#admission" data-page="admission">Open Admission Portal ↗</a>
+ </div>
+ <div class="content-box">
+  <h3>Other Documents</h3>
+  <p>Official prospectuses, school calendars and policies can be added here after they are approved by the institution.</p>
+ </div>`
+},
+
+contact:{
+ title:"Contact the School",
+ subtitle:"We welcome questions from parents, guardians and visitors.",
+ html:`
+ <div class="contact-grid">
+  <div class="panel contact-info">
+   <h3 style="font:700 20px 'Playfair Display';color:#082b59">School Information</h3>
+   <div class="contact-item"><div class="contact-icon">⌖</div><div><b>Address</b><span>Nargho-3, Rajgarh Rural Municipality, Saptari, Nepal</span></div></div>
+   <div class="contact-item"><div class="contact-icon">☎</div><div><b>School Phone</b><a href="tel:9811774276">9811774276</a></div></div>
+   <div class="contact-item"><div class="contact-icon">✉</div><div><b>School Email</b><a href="mailto:rsynepal@gmail.com">rsynepal@gmail.com</a></div></div>
+   <div class="contact-item"><div class="contact-icon">♙</div><div><b>Principal</b><span>Agni Deo Yadav</span></div></div>
+  </div>
+  <div class="panel contact-form">
+   <h3 style="font:700 20px 'Playfair Display';color:#082b59;margin-top:0">Send an Email Enquiry</h3>
+   <form id="contactForm">
+    <div class="form-grid">
+     <div class="field full"><label>Your Name *</label><input name="name" required></div>
+     <div class="field full"><label>Your Email *</label><input name="email" type="email" required></div>
+     <div class="field full"><label>Subject *</label><input name="subject" required></div>
+     <div class="field full"><label>Message *</label><textarea name="message" required></textarea></div>
+    </div>
+    <p style="font-size:10px;color:#718197;line-height:1.7">This opens your email application with the message prepared. It does not send or store data on this website.</p>
+    <button class="btn btn-gold" type="submit">Prepare Email ↗</button>
+   </form>
+  </div>
+ </div>`
+},
+
+privacy:{
+ title:"Privacy Policy",
+ subtitle:"Information about this demonstration website.",
+ html:`
+ <div class="content-box">
+  <h3>Privacy Policy</h3>
+  <p>This website is a front-end demonstration for Shree Baba Dihibhar Study Circle. It does not currently have a server, student database, account system or online admission submission service.</p>
+  <h4>Information entered into forms</h4>
+  <p>Admission forms can be downloaded to the visitor's device. Contact and admission email buttons prepare a message using the visitor's email application. The website itself does not transmit form information to a server.</p>
+  <h4>Children's information</h4>
+  <p>Parents and guardians should contact the school directly before sharing a child's personal information. Do not enter sensitive identity details or private documents into this demonstration website.</p>
+  <h4>External services</h4>
+  <p>Fonts and sample photographs may load from third-party websites. Those providers may process technical connection information under their own policies.</p>
+  <h4>Policy updates</h4>
+  <p>The school should review and replace this starter policy with a final policy that accurately describes its actual hosting, forms, data storage and privacy practices before public launch.</p>
+ </div>`
+},
+
+developer:{
+ title:"Website Developer",
+ subtitle:"Website design and development information.",
+ html:`
+ <div class="content-box">
+  <h3>Designed & Developed By</h3>
+  <p><b>Rabishankar Yadav</b><br>Computer Science Student<br>Prasadi Academy College</p>
+  <h4>Developer Contact Information</h4>
+  <p><b>Email:</b> <a href="mailto:mrrabishankarnepali@gmail.com">mrrabishankarnepali@gmail.com</a></p>
+  <p><b>Phone:</b> <a href="tel:9718131410">9718131410</a></p>
+  <p><b>Alternative Phone:</b> <a href="tel:9702552571">9702552571</a></p>
+  <p>This website concept is designed as a responsive institutional information portal.</p>
+ </div>`
+}
+
+};
+
+/* ==========================================================
+   PAGE NAVIGATION
+========================================================== */
+
+function showPage(key){
+ const home=document.getElementById("homePage");
+ const inner=document.getElementById("innerPage");
+ const navLinks=document.getElementById("navLinks");
+
+ document.querySelectorAll("[data-page]").forEach(link=>{
+  link.classList.toggle("active",link.dataset.page===key);
+ });
+
+ navLinks.classList.remove("open");
+
+ if(key==="home"){
+  home.classList.remove("hidden");
+  inner.classList.add("hidden");
+  window.scrollTo({top:0,behavior:"smooth"});
+  return;
+ }
+
+ const page=pageData[key] || pageData.about;
+
+ home.classList.add("hidden");
+ inner.classList.remove("hidden");
+
+ document.getElementById("pageTitle").textContent=page.title;
+ document.getElementById("pageSubtitle").textContent=page.subtitle;
+ document.getElementById("pageContent").innerHTML=page.html;
+
+ window.scrollTo({top:0,behavior:"smooth"});
+
+ if(key==="admission") initialiseAdmissionForm();
+ if(key==="downloads") initialiseDownloadPage();
+ if(key==="contact") initialiseContactForm();
+}
+
+document.addEventListener("click",function(event){
+ const link=event.target.closest("[data-page]");
+ if(!link)return;
+ event.preventDefault();
+ showPage(link.dataset.page);
+});
+
+document.getElementById("menuToggle").addEventListener("click",()=>{
+ document.getElementById("navLinks").classList.toggle("open");
+});
+
+/* ==========================================================
+   HERO SLIDER
+========================================================== */
+
+let currentSlide=0;
+const heroSlides=[...document.querySelectorAll(".hero-slide")];
+const heroDots=[...document.querySelectorAll(".hero-dots button")];
+
+function changeSlide(index){
+ currentSlide=(index+heroSlides.length)%heroSlides.length;
+ heroSlides.forEach((slide,i)=>slide.classList.toggle("active",i===currentSlide));
+ heroDots.forEach((dot,i)=>dot.classList.toggle("active",i===currentSlide));
+}
+
+document.getElementById("previousSlide").onclick=()=>changeSlide(currentSlide-1);
+document.getElementById("nextSlide").onclick=()=>changeSlide(currentSlide+1);
+heroDots.forEach((dot,index)=>dot.onclick=()=>changeSlide(index));
+
+setInterval(()=>changeSlide(currentSlide+1),6500);
+
+/* ==========================================================
+   ADMISSION FORM — MULTI STEP
+========================================================== */
+
+let currentStep=0;
+let admissionInitialised=false;
+
+function initialiseAdmissionForm(){
+ const form=document.getElementById("admissionForm");
+ if(!form || admissionInitialised)return;
+ admissionInitialised=true;
+
+ const steps=[...form.querySelectorAll(".form-step")];
+ const stepIndicators=[...document.querySelectorAll("#stepper .step")];
+ const progress=document.getElementById("progressFill");
+ const previous=document.getElementById("previousStep");
+ const next=document.getElementById("nextStep");
+
+ currentStep=0;
+
+ function showStep(index){
+  currentStep=index;
+
+  steps.forEach((step,i)=>step.classList.toggle("active",i===index));
+
+  stepIndicators.forEach((step,i)=>{
+   step.classList.toggle("active",i===index);
+   step.classList.toggle("done",i<index);
+  });
+
+  progress.style.width=((index+1)/steps.length*100)+"%";
+
+  previous.style.visibility=index===0?"hidden":"visible";
+  next.textContent=index===steps.length-1?"Review Complete":"Continue →";
+
+  if(index===4)buildReview();
+  document.querySelector(".form-shell").scrollIntoView({behavior:"smooth",block:"start"});
+ }
+
+ function validateStep(){
+  const fields=[...steps[currentStep].querySelectorAll("input,select,textarea")];
+
+  for(const field of fields){
+   if(field.type==="checkbox" && field.required && !field.checked){
+    field.reportValidity();
+    return false;
+   }
+
+   if(field.required && !field.checkValidity()){
+    field.reportValidity();
+    field.focus();
+    return false;
+   }
+  }
+
+  return true;
+ }
+
+ next.addEventListener("click",()=>{
+  if(!validateStep())return;
+  if(currentStep<4)showStep(currentStep+1);
+ });
+
+ previous.addEventListener("click",()=>{
+  if(currentStep>0)showStep(currentStep-1);
+ });
+
+ function getFormData(){
+  const data={};
+  new FormData(form).forEach((value,key)=>data[key]=value);
+  return data;
+ }
+
+ function buildReview(){
+  const data=getFormData();
+  const review=document.getElementById("reviewContent");
+
+  const groups=[
+   ["Student Information",[
+    ["Student Name",data.studentName],
+    ["Date of Birth",data.dob],
+    ["Preferred Language",data.language],
+    ["Student Phone",data.studentPhone],
+    ["Student Email",data.studentEmail]
+   ]],
+   ["Parent / Guardian",[
+    ["Father's Name",data.fatherName],
+    ["Mother's Name",data.motherName],
+    ["Guardian Name",data.guardianName],
+    ["Relationship",data.relationship],
+    ["Guardian Phone",data.guardianPhone],
+    ["Alternative Phone",data.alternativePhone],
+    ["Guardian Email",data.guardianEmail]
+   ]],
+   ["Academic Information",[
+    ["Academic Year",data.academicYear],
+    ["Class Applying For",data.classApplying],
+    ["Previous School",data.previousSchool],
+    ["Last Class Completed",data.lastClass],
+    ["Admission Category",data.admissionCategory],
+    ["Preferred Visit Date",data.visitDate],
+    ["Additional Information",data.academicNotes]
+   ]],
+   ["Address",[
+    ["Province",data.province],
+    ["District",data.district],
+    ["Municipality",data.municipality],
+    ["Ward",data.ward],
+    ["Address",data.address]
+   ]]
+  ];
+
+  review.innerHTML=groups.map(group=>`
+   <div style="margin-bottom:18px">
+    <h4 style="font-size:12px;color:#a47a2d;margin:0 0 8px">${group[0]}</h4>
+    <table class="review-table">
+     ${group[1].map(item=>`
+      <tr><th>${escapeHTML(item[0])}</th><td>${escapeHTML(item[1]||"Not provided")}</td></tr>
+     `).join("")}
+    </table>
+   </div>
+  `).join("");
+ }
+
+ function escapeHTML(value){
+  return String(value??"").replace(/[&<>"']/g,char=>({
+   "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"
+  }[char]));
+ }
+
+ function applicationHTML(data){
+  const fields=[
+   ["Student Information",[
+    ["Student Name",data.studentName],["Date of Birth",data.dob],
+    ["Preferred Language",data.language],["Student Phone",data.studentPhone],
+    ["Student Email",data.studentEmail]
+   ]],
+   ["Parent / Guardian Information",[
+    ["Father's Name",data.fatherName],["Mother's Name",data.motherName],
+    ["Guardian Name",data.guardianName],["Relationship",data.relationship],
+    ["Guardian Phone",data.guardianPhone],["Alternative Phone",data.alternativePhone],
+    ["Guardian Email",data.guardianEmail]
+   ]],
+   ["Academic Information",[
+    ["Academic Year",data.academicYear],["Class Applying For",data.classApplying],
+    ["Previous School",data.previousSchool],["Last Class Completed",data.lastClass],
+    ["Admission Category",data.admissionCategory],["Preferred Visit Date",data.visitDate],
+    ["Additional Information",data.academicNotes]
+   ]],
+   ["Address Information",[
+    ["Province",data.province],["District",data.district],
+    ["Municipality",data.municipality],["Ward",data.ward],
+    ["Address",data.address]
+   ]]
+  ];
+
+  const safe=value=>escapeHTML(value||"Not provided");
+
+  return `<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Admission Application - Shree Baba Dihibhar Study Circle</title>
+<style>
+body{font-family:Arial,sans-serif;color:#182b43;margin:0;background:#f3f6fa}
+.sheet{max-width:850px;margin:30px auto;background:white;padding:40px;border:1px solid #dce4ed}
+.header{text-align:center;border-bottom:3px solid #092b59;padding-bottom:18px}
+.header h1{font-size:23px;color:#092b59;margin:8px}
+.header p{font-size:12px;margin:5px}
+.gold{color:#a57b2d;font-size:10px;letter-spacing:2px;font-weight:bold}
+h2{font-size:16px;color:#092b59;margin-top:25px;border-bottom:1px solid #dce4ed;padding-bottom:8px}
+table{width:100%;border-collapse:collapse;font-size:12px}
+th,td{padding:10px;border:1px solid #dce4ed;text-align:left;vertical-align:top}
+th{width:36%;background:#f3f6fa;color:#092b59}
+td{overflow-wrap:anywhere}
+.footer{font-size:10px;color:#6d7d90;margin-top:30px;line-height:1.7}
+.signature{display:flex;justify-content:space-between;margin-top:55px;font-size:11px}
+.signature div{border-top:1px solid #555;width:42%;padding-top:8px}
+button{background:#092b59;color:white;border:0;padding:12px 18px;border-radius:5px;cursor:pointer}
+@media print{body{background:white}.sheet{margin:0 auto;border:0;padding:15px}.no-print{display:none}}
+</style>
+</head>
+<body>
+<div class="sheet">
+ <div class="header">
+  <div class="gold">KNOWLEDGE • CHARACTER • EXCELLENCE</div>
+  <h1>SHREE BABA DIHIBHAR STUDY CIRCLE</h1>
+  <p>Nargho-3, Rajgarh Rural Municipality, Saptari, Nepal</p>
+  <p><b>STUDENT ADMISSION APPLICATION</b></p>
+ </div>
+ ${fields.map(group=>`
+  <h2>${safe(group[0])}</h2>
+  <table>${group[1].map(row=>`<tr><th>${safe(row[0])}</th><td>${safe(row[1])}</td></tr>`).join("")}</table>
+ `).join("")}
+ <h2>Parent / Guardian Declaration</h2>
+ <p style="font-size:12px;line-height:1.7">I confirm that the information provided in this application is accurate to the best of my knowledge. I understand that the school may request appropriate supporting documents during an in-person verification process.</p>
+ <div class="signature"><div>Parent / Guardian Signature</div><div>Date</div></div>
+ <div class="signature"><div>For School Office Use</div><div>Admission / Verification Notes</div></div>
+ <div class="footer">
+  <b>School Contact:</b> 9811774276 · rsynepal@gmail.com<br>
+  This application copy was generated by the website form. It is not proof of admission or an admission confirmation. Final admission is subject to school verification and approval.
+ </div>
+ <p class="no-print" style="text-align:center;margin-top:30px"><button onclick="window.print()">Print / Save as PDF</button></p>
+</div>
+</body></html>`;
+ }
+
+ function downloadFile(filename,content,type="text/html"){
+  const blob=new Blob([content],{type:type+";charset=utf-8"});
+  const url=URL.createObjectURL(blob);
+  const link=document.createElement("a");
+  link.href=url;
+  link.download=filename;
+  document.body.appendChild(link);
+  link.click();
+  link.remove();
+  setTimeout(()=>URL.revokeObjectURL(url),1500);
+ }
+
+ function blankFormHTML(){
+  const fields=[
+   ["STUDENT INFORMATION",[
+    ["Student's Full Name","text"],["Date of Birth","date"],
+    ["Preferred Language","text"],["Student Phone","tel"],["Student Email","email"]
+   ]],
+   ["PARENT / GUARDIAN INFORMATION",[
+    ["Father's Name","text"],["Mother's Name","text"],
+    ["Guardian's Full Name","text"],["Relationship to Student","text"],
+    ["Guardian Mobile Number","tel"],["Alternative Phone","tel"],["Guardian Email","email"]
+   ]],
+   ["ACADEMIC INFORMATION",[
+    ["Academic Year","text"],["Class Applying For","text"],
+    ["Previous School Name","text"],["Last Class Completed","text"],
+    ["Admission Category","text"],["Preferred Visit Date","date"]
+   ]],
+   ["ADDRESS INFORMATION",[
+    ["Province","text"],["District","text"],["Municipality","text"],
+    ["Ward Number","text"],["General Address","text"]
+   ]]
+  ];
+
+  return `<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Blank Admission Form - Shree Baba Dihibhar Study Circle</title>
+  <style>
+  body{font-family:Arial,sans-serif;background:#f2f5f9;color:#182b43;margin:0}
+  .sheet{max-width:850px;margin:25px auto;background:#fff;padding:35px;border:1px solid #dce4ed}
+  header{text-align:center;border-bottom:3px solid #092b59;padding-bottom:15px}
+  header h1{font-size:22px;color:#092b59;margin:8px}
+  header p{font-size:12px;margin:5px}
+  .gold{font-size:10px;color:#a57b2d;letter-spacing:2px;font-weight:bold}
+  h2{font-size:14px;color:#092b59;margin-top:25px;border-bottom:1px solid #ddd;padding-bottom:8px}
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:15px}
+  label{font-size:11px;font-weight:bold;display:block;margin-bottom:6px}
+  input,textarea{width:100%;padding:10px;border:1px solid #ccd6e2;border-radius:4px;box-sizing:border-box;font:12px Arial}
+  .full{grid-column:1/-1}
+  textarea{min-height:70px}
+  .note{font-size:11px;line-height:1.7;color:#596b80;background:#fff8e7;padding:12px;margin-top:20px}
+  .sign{display:flex;justify-content:space-between;margin-top:55px;font-size:11px}
+  .sign span{width:42%;border-top:1px solid #555;padding-top:8px}
+  button{background:#092b59;color:#fff;border:0;padding:12px 18px;border-radius:5px}
+  @media(max-width:600px){.sheet{margin:0;padding:18px}.grid{grid-template-columns:1fr}.full{grid-column:auto}}
+  @media print{body{background:#fff}.sheet{margin:0;border:0}}
+  </style></head><body><main class="sheet">
+  <header><div class="gold">KNOWLEDGE • CHARACTER • EXCELLENCE</div>
+  <h1>SHREE BABA DIHIBHAR STUDY CIRCLE</h1>
+  <p>Nargho-3, Rajgarh Rural Municipality, Saptari, Nepal</p>
+  <p><b>STUDENT ADMISSION APPLICATION FORM</b></p></header>
+  <form>
+  ${fields.map(group=>`<h2>${group[0]}</h2><div class="grid">${group[1].map(field=>`<div class="${field[0]==="General Address"?"full":""}"><label>${field[0]}</label><input type="${field[1]}" ${field[0]==="Date of Birth"?"":" "}></div>`).join("")}</div>`).join("")}
+  <h2>DECLARATION</h2><p style="font-size:11px;line-height:1.7">I confirm that the information provided is accurate to the best of my knowledge. The school may request appropriate supporting documents during in-person verification.</p>
+  <div class="sign"><span>Parent / Guardian Signature</span><span>Date</span></div>
+  <div class="sign"><span>For School Office Use</span><span>Admission Notes</span></div>
+  <p class="note">School contact: 9811774276 · rsynepal@gmail.com. This blank form is a printable application document. Submitting this form does not guarantee admission.</p>
+  <p style="text-align:center;margin-top:25px"><button type="button" onclick="window.print()">Print / Save as PDF</button></p>
+  </form></main></body></html>`;
+ }
+
+ document.getElementById("downloadBlank").onclick=()=>{
+  downloadFile("Shree-Baba-Dihibhar-Blank-Admission-Form.html",blankFormHTML());
+ };
+
+ document.getElementById("downloadCompleted").onclick=()=>{
+  if(!form.reportValidity())return;
+  const data=getFormData();
+  downloadFile("Shree-Baba-Dihibhar-Completed-Admission-Application.html",applicationHTML(data));
+  document.getElementById("applicationStatus").textContent="Your completed application document has been prepared for download.";
+ };
+
+ document.getElementById("printForm").onclick=()=>window.print();
+ document.getElementById("printCompleted").onclick=()=>{
+  if(!form.reportValidity())return;
+  const data=getFormData();
+  const printWindow=window.open("","_blank");
+  if(!printWindow){
+   alert("Please allow pop-ups for this website to print your application.");
+   return;
+  }
+  printWindow.document.open();
+  printWindow.document.write(applicationHTML(data));
+  printWindow.document.close();
+  printWindow.focus();
+  setTimeout(()=>printWindow.print(),500);
+ };
+
+ showStep(0);
+}
+
+/* ==========================================================
+   DOWNLOADS PAGE
+========================================================== */
+
+function initialiseDownloadPage(){
+ const button=document.getElementById("downloadBlankPage");
+ if(!button)return;
+ button.onclick=()=>{
+  const blank=`<!DOCTYPE html>
+<html><head><meta charset="UTF-8"><title>Admission Form</title>
+<style>
+body{font-family:Arial;margin:30px;color:#17314f}
+main{max-width:800px;margin:auto}
+h1{text-align:center;color:#092b59;font-size:22px}
+h2{font-size:15px;color:#092b59;border-bottom:1px solid #ccc;padding-bottom:8px;margin-top:25px}
+label{display:block;font-size:12px;font-weight:bold;margin:13px 0 5px}
+input,textarea{width:100%;padding:10px;border:1px solid #bbb;box-sizing:border-box}
+textarea{height:60px}
+button{padding:12px 18px;background:#092b59;color:white;border:0;margin-top:20px}
+@media print{button{display:none}}
+</style></head><body><main>
+<h1>SHREE BABA DIHIBHAR STUDY CIRCLE</h1>
+<p style="text-align:center">Nargho-3, Rajgarh Rural Municipality, Saptari, Nepal</p>
+<p style="text-align:center"><b>STUDENT ADMISSION APPLICATION FORM</b></p>
+<form>
+<h2>Student Information</h2>
+${["Student Full Name","Date of Birth","Preferred Language","Student Phone","Student Email"].map(x=>`<label>${x}</label><input ${x==="Date of Birth"?'type="date"':x==="Student Email"?'type="email"':"type='text'"}>`).join("")}
+<h2>Parent / Guardian Information</h2>
+${["Father's Name","Mother's Name","Guardian's Name","Relationship","Guardian Phone","Alternative Phone","Guardian Email"].map(x=>`<label>${x}</label><input>`).join("")}
+<h2>Academic Information</h2>
+${["Academic Year","Class Applying For","Previous School","Last Class Completed","Admission Category"].map(x=>`<label>${x}</label><input>`).join("")}
+<h2>Address</h2>
+${["Province","District","Municipality","Ward","Address"].map(x=>`<label>${x}</label><input>`).join("")}
+<h2>Declaration</h2>
+<p>I confirm that the information provided is accurate to the best of my knowledge.</p>
+<label>Parent / Guardian Signature</label><input>
+<label>Date</label><input type="date">
+<button type="button" onclick="window.print()">Print / Save as PDF</button>
+</form></main></body></html>`;
+  const blob=new Blob([blank],{type:"text/html;charset=utf-8"});
+  const url=URL.createObjectURL(blob);
+  const a=document.createElement("a");
+  a.href=url;
+  a.download="Shree-Baba-Dihibhar-Admission-Form.html";
+  a.click();
+  setTimeout(()=>URL.revokeObjectURL(url),1500);
+ };
+}
+
+/* ==========================================================
+   CONTACT FORM
+========================================================== */
+
+function initialiseContactForm(){
+ const form=document.getElementById("contactForm");
+ if(!form)return;
+
+ form.onsubmit=function(event){
+  event.preventDefault();
+  const data=new FormData(form);
+  const body=
+   "Name: "+data.get("name")+
+   "\nEmail: "+data.get("email")+
+   "\n\nMessage: "+data.get("message");
+
+  const mailto="mailto:rsynepal@gmail.com?subject="+
+   encodeURIComponent(data.get("subject"))+
+   "&body="+encodeURIComponent(body);
+
+  window.location.href=mailto;
+ };
+}
+
+/* ==========================================================
+   GENERAL
+========================================================== */
+
+document.getElementById("year").textContent=new Date().getFullYear();
+
+const backTop=document.getElementById("backTop");
+window.addEventListener("scroll",()=>{
+ backTop.style.display=window.scrollY>350?"block":"none";
+});
+backTop.addEventListener("click",()=>{
+ window.scrollTo({top:0,behavior:"smooth"});
+});
+
+/* Open the correct page if a page link is loaded directly */
+window.addEventListener("load",()=>{
+ const hash=location.hash.replace("#","");
+ if(hash && pageData[hash])showPage(hash);
+});
+</script>
+
+</body>
+</html>
